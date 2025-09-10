@@ -1,16 +1,31 @@
-## Hi there 👋
+# Mohamed Ahmed - Software Engineer & Problem Solver
 
-<!--
-**Mohamed-Ahmed597/Mohamed-Ahmed597** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! I’m Mohamed Ahmed, a passionate software developer who loves challenges and solving complex problems. I believe continuous learning is the key to excellence, and I always strive to improve my skills in programming, algorithms, and modern application development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Skills
+
+**Programming Languages:** C++, Go, JavaScript, TypeScript  
+**Web Development:** HTML, CSS, Bootstrap, Tailwind, React  
+**Databases:** SQL  
+**Advanced Programming:** OOP, Data Structures, Algorithms, Problem Solving  
+**Networking & OS:** Networking, Operating Systems  
+
+---
+
+## Current Interests
+
+- Building practical Full-Stack applications using React and TypeScript.  
+- Optimizing code performance and exploring ways to speed up applications.  
+- Exploring the latest technologies in software development and tackling challenging programming problems.  
+- Designing attractive user interfaces with smooth user experiences.
+
+---
+
+
+## Get in Touch
+
+- Email: `muhammadahmedeb@gmail.com`  
+- GitHub: [Mohamed-Ahmed597](https://github.com/Mohamed-Ahmed597)
+- Linkedin:[Mohamed-Ahmed](https://www.linkedin.com/in/mohamed-ahmed1155)
